@@ -1,6 +1,5 @@
 ![Mastering Engine](MasteringCoverCode.jpeg)
 
-markdown
 # Mastering Engine
 
 Browser-based audio mastering chain using the Web Audio API.
