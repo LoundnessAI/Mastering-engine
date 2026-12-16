@@ -1,3 +1,5 @@
+![Mastering Engine](MasteringCoverCode.jpeg)
+
 markdown
 # Mastering Engine
 
